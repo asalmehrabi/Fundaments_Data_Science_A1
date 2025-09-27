@@ -1,199 +1,161 @@
-index,iso3,Country or Area
+index,iso3,Country_or_Area
 0,ZWE,Zimbabwe
 1,ZMB,Zambia
 2,YEM,Yemen
 3,VNM,Viet Nam
 4,VEN,Venezuela (Bolivarian Republic of)
-5,VUT,Vanuatu
-6,UZB,Uzbekistan
-7,URY,Uruguay
-8,USA,United States of America
-9,TZA,United Republic of Tanzania
-10,GBR,United Kingdom of Great Britain and Northern Ireland
-11,ARE,United Arab Emirates
-12,UKR,Ukraine
-13,UGA,Uganda
-14,TUR,Türkiye
-15,TUV,Tuvalu
-16,TKM,Turkmenistan
-17,TUN,Tunisia
-18,TTO,Trinidad and Tobago
-19,TON,Tonga
-20,TGO,Togo
-21,TLS,Timor-Leste
-22,THA,Thailand
-23,TJK,Tajikistan
-24,SYR,Syrian Arab Republic
-25,CHE,Switzerland
-26,SWE,Sweden
-27,SUR,Suriname
-28,SDN,Sudan
-29,PSE,State of Palestine
-30,LKA,Sri Lanka
-31,ESP,Spain
-32,SSD,South Sudan
-33,ZAF,South Africa
-34,SOM,Somalia
-35,SLB,Solomon Islands
-36,SVN,Slovenia
-37,SVK,Slovakia
-38,SGP,Singapore
-39,SLE,Sierra Leone
-40,SYC,Seychelles
-41,SRB,Serbia
-42,SEN,Senegal
-43,SAU,Saudi Arabia
-44,STP,Sao Tome and Principe
-45,SMR,San Marino
-46,WSM,Samoa
-47,VCT,Saint Vincent and the Grenadines
-48,LCA,Saint Lucia
-49,KNA,Saint Kitts and Nevis
-50,RWA,Rwanda
-51,RUS,Russian Federation
-52,ROU,Romania
-53,MDA,Republic of Moldova
-54,KOR,Republic of Korea
-55,QAT,Qatar
-56,PRT,Portugal
-57,POL,Poland
-58,PHL,Philippines
-59,PER,Peru
-60,PRY,Paraguay
-61,PNG,Papua New Guinea
-62,PAN,Panama
-63,PLW,Palau
-64,PAK,Pakistan
-65,OMN,Oman
-66,NOR,Norway
-67,MKD,North Macedonia
-68,NGA,Nigeria
-69,NER,Niger
-70,NIC,Nicaragua
-71,NZL,New Zealand
-72,NLD,Netherlands (Kingdom of the)
-73,NPL,Nepal
-74,NRU,Nauru
-75,NAM,Namibia
-76,MMR,Myanmar
-77,MOZ,Mozambique
-78,MAR,Morocco
-79,MNE,Montenegro
-80,MNG,Mongolia
-81,MCO,Monaco
-82,FSM,Micronesia (Federated States of)
-83,MEX,Mexico
-84,MUS,Mauritius
-85,MRT,Mauritania
-86,MHL,Marshall Islands
-87,MLT,Malta
-88,MLI,Mali
-89,MDV,Maldives
-90,MYS,Malaysia
-91,MWI,Malawi
-92,MDG,Madagascar
-93,LUX,Luxembourg
-94,LTU,Lithuania
-95,LIE,Liechtenstein
-96,LBY,Libya
-97,LBR,Liberia
-98,LSO,Lesotho
-99,LBN,Lebanon
-100,LVA,Latvia
-101,LAO,Lao People's Democratic Republic
-102,KGZ,Kyrgyzstan
-103,KWT,Kuwait
-104,KIR,Kiribati
-105,KEN,Kenya
-106,KAZ,Kazakhstan
-107,JOR,Jordan
-108,JPN,Japan
-109,JAM,Jamaica
-110,ITA,Italy
-111,ISR,Israel
-112,IRL,Ireland
-113,IRQ,Iraq
-114,IRN,Iran (Islamic Republic of)
-115,IDN,Indonesia
-116,IND,India
-117,ISL,Iceland
-118,HUN,Hungary
-119,HND,Honduras
-120,VAT,Holy See
-121,HTI,Haiti
-122,GUY,Guyana
-123,GNB,Guinea-Bissau
-124,GIN,Guinea
-125,GTM,Guatemala
-126,GRD,Grenada
-127,GRC,Greece
-128,GHA,Ghana
-129,DEU,Germany
-130,GEO,Georgia
-131,GMB,Gambia
-132,GAB,Gabon
-133,FRA,France
-134,FIN,Finland
-135,FJI,Fiji
-136,ETH,Ethiopia
-137,SWZ,Eswatini
-138,EST,Estonia
-139,ERI,Eritrea
-140,GNQ,Equatorial Guinea
-141,SLV,El Salvador
-142,EGY,Egypt
-143,ECU,Ecuador
-144,DOM,Dominican Republic
-145,DMA,Dominica
-146,DJI,Djibouti
-147,DNK,Denmark
-148,COD,Democratic Republic of the Congo
-149,PRK,Democratic People's Republic of Korea
-150,CIV,Côte d’Ivoire
-151,CZE,Czechia
-152,CYP,Cyprus
-153,CUB,Cuba
-154,HRV,Croatia
-155,CRI,Costa Rica
-156,COG,Congo
-157,COM,Comoros
-158,COL,Colombia
-159,CHN,China
-160,CHL,Chile
-161,TCD,Chad
-162,CAF,Central African Republic
-163,CAN,Canada
-164,CMR,Cameroon
-165,KHM,Cambodia
-166,CPV,Cabo Verde
-167,BDI,Burundi
-168,BFA,Burkina Faso
-169,BGR,Bulgaria
-170,BRN,Brunei Darussalam
-171,BRA,Brazil
-172,BWA,Botswana
-173,BIH,Bosnia and Herzegovina
-174,BOL,Bolivia (Plurinational State of)
-175,BTN,Bhutan
-176,BEN,Benin
-177,BLZ,Belize
-178,BEL,Belgium
-179,BLR,Belarus
-180,BRB,Barbados
-181,BGD,Bangladesh
-182,BHR,Bahrain
-183,BHS,Bahamas
-184,AZE,Azerbaijan
-185,AUT,Austria
-186,AUS,Australia
-187,ARM,Armenia
-188,ARG,Argentina
-189,ATG,Antigua and Barbuda
-190,AGO,Angola
-191,AND,Andorra
-192,DZA,Algeria
-193,ALB,Albania
-194,AFG,Afghanistan
-195,EU,
-196,KSV,
-197,TWN,
+5,UZB,Uzbekistan
+6,URY,Uruguay
+7,USA,United States of America
+8,TZA,United Republic of Tanzania
+9,GBR,United Kingdom of Great Britain and Northern Ireland
+10,ARE,United Arab Emirates
+11,UKR,Ukraine
+12,UGA,Uganda
+13,TUR,Türkiye
+14,TKM,Turkmenistan
+15,TUN,Tunisia
+16,TTO,Trinidad and Tobago
+17,TGO,Togo
+18,TLS,Timor-Leste
+19,THA,Thailand
+20,TJK,Tajikistan
+21,SYR,Syrian Arab Republic
+22,CHE,Switzerland
+23,SWE,Sweden
+24,SDN,Sudan
+25,PSE,State of Palestine
+26,LKA,Sri Lanka
+27,ESP,Spain
+28,SSD,South Sudan
+29,ZAF,South Africa
+30,SOM,Somalia
+31,SVN,Slovenia
+32,SVK,Slovakia
+33,SGP,Singapore
+34,SLE,Sierra Leone
+35,SRB,Serbia
+36,SEN,Senegal
+37,SAU,Saudi Arabia
+38,RWA,Rwanda
+39,RUS,Russian Federation
+40,ROU,Romania
+41,MDA,Republic of Moldova
+42,KOR,Republic of Korea
+43,QAT,Qatar
+44,PRT,Portugal
+45,POL,Poland
+46,PHL,Philippines
+47,PER,Peru
+48,PRY,Paraguay
+49,PNG,Papua New Guinea
+50,PAN,Panama
+51,PAK,Pakistan
+52,OMN,Oman
+53,NOR,Norway
+54,MKD,North Macedonia
+55,NGA,Nigeria
+56,NER,Niger
+57,NIC,Nicaragua
+58,NZL,New Zealand
+59,NLD,Netherlands (Kingdom of the)
+60,NPL,Nepal
+61,NAM,Namibia
+62,MMR,Myanmar
+63,MOZ,Mozambique
+64,MAR,Morocco
+65,MNE,Montenegro
+66,MNG,Mongolia
+67,MEX,Mexico
+68,MUS,Mauritius
+69,MRT,Mauritania
+70,MLI,Mali
+71,MYS,Malaysia
+72,MWI,Malawi
+73,MDG,Madagascar
+74,LTU,Lithuania
+75,LBY,Libya
+76,LBR,Liberia
+77,LSO,Lesotho
+78,LBN,Lebanon
+79,LVA,Latvia
+80,LAO,Lao People's Democratic Republic
+81,KGZ,Kyrgyzstan
+82,KWT,Kuwait
+83,KEN,Kenya
+84,KAZ,Kazakhstan
+85,JOR,Jordan
+86,JPN,Japan
+87,JAM,Jamaica
+88,ITA,Italy
+89,ISR,Israel
+90,IRL,Ireland
+91,IRQ,Iraq
+92,IRN,Iran (Islamic Republic of)
+93,IDN,Indonesia
+94,IND,India
+95,ISL,Iceland
+96,HUN,Hungary
+97,HND,Honduras
+98,HTI,Haiti
+99,GUY,Guyana
+100,GNB,Guinea-Bissau
+101,GIN,Guinea
+102,GTM,Guatemala
+103,GRC,Greece
+104,GHA,Ghana
+105,DEU,Germany
+106,GEO,Georgia
+107,GMB,Gambia
+108,GAB,Gabon
+109,FRA,France
+110,FIN,Finland
+111,ETH,Ethiopia
+112,SWZ,Eswatini
+113,EST,Estonia
+114,ERI,Eritrea
+115,GNQ,Equatorial Guinea
+116,SLV,El Salvador
+117,EGY,Egypt
+118,ECU,Ecuador
+119,DOM,Dominican Republic
+120,DJI,Djibouti
+121,DNK,Denmark
+122,COD,Democratic Republic of the Congo
+123,CIV,Côte d’Ivoire
+124,CZE,Czechia
+125,CYP,Cyprus
+126,CUB,Cuba
+127,HRV,Croatia
+128,CRI,Costa Rica
+129,COG,Congo
+130,COL,Colombia
+131,CHN,China
+132,CHL,Chile
+133,TCD,Chad
+134,CAF,Central African Republic
+135,CAN,Canada
+136,CMR,Cameroon
+137,KHM,Cambodia
+138,BDI,Burundi
+139,BFA,Burkina Faso
+140,BGR,Bulgaria
+141,BRA,Brazil
+142,BWA,Botswana
+143,BIH,Bosnia and Herzegovina
+144,BOL,Bolivia (Plurinational State of)
+145,BTN,Bhutan
+146,BEN,Benin
+147,BEL,Belgium
+148,BLR,Belarus
+149,BGD,Bangladesh
+150,BHR,Bahrain
+151,AZE,Azerbaijan
+152,AUT,Austria
+153,AUS,Australia
+154,ARM,Armenia
+155,ARG,Argentina
+156,AGO,Angola
+157,DZA,Algeria
+158,ALB,Albania
+159,AFG,Afghanistan
